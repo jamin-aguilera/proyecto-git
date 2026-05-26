@@ -1,0 +1,31 @@
+body{
+    background-color: rgb(1, 7, 20);
+    color:aliceblue;
+    font-family: 'Century Gothic', Arial;
+}
+h1{
+    padding: 3rem;
+}
+section h2{
+    text-transform: uppercase;
+    padding: 2rem; 
+    border-style: solid;
+}
+section{
+    text-align: center;
+    padding: 1rem;
+    border-style: solid;
+}
+ul{
+    list-style: none;
+
+}
+footer{
+    text-align: center;
+}
+.objetivos{
+    border-style:dashed;
+    padding: 2rem;
+    color: rgb(2, 2, 30);
+    background-color: rgb(208, 246, 255);
+}
