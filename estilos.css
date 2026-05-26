@@ -29,3 +29,23 @@ footer{
     color: rgb(2, 2, 30);
     background-color: rgb(208, 246, 255);
 }
+
+button{
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 10px;
+    background-color: rgb(208, 246, 255);
+    color: rgb(1, 7, 20);
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover{
+    opacity: 0.8;
+}
+
+#mensaje{
+    margin-top: 2rem;
+    font-size: 1.2rem;
+    color: rgb(208, 246, 255);
+}
